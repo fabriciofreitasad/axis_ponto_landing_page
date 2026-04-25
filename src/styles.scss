@@ -61,3 +61,10 @@ button {
   min-height: 44px;
   padding-inline: 22px !important;
 }
+
+.mat-mdc-unelevated-button .mdc-button__label,
+.mat-mdc-outlined-button .mdc-button__label,
+.mat-mdc-button .mdc-button__label {
+  line-height: 1.25;
+  white-space: normal;
+}

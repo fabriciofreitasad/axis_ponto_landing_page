@@ -1,25 +1,23 @@
 import { Routes } from '@angular/router';
 
+import { Landing as LandingComponent } from './pages/landing/landing';
+import { LoginPlaceholder as LoginComponent } from './pages/login-placeholder/login-placeholder';
+
 export const routes: Routes = [
   {
     path: '',
-    redirectTo: 'landing',
-    pathMatch: 'full',
+    component: LandingComponent,
   },
   {
     path: 'landing',
-    loadComponent: () =>
-      import('./pages/landing/landing').then((component) => component.Landing),
+    component: LandingComponent,
   },
   {
     path: 'auth/login',
-    loadComponent: () =>
-      import('./pages/login-placeholder/login-placeholder').then(
-        (component) => component.LoginPlaceholder,
-      ),
+    component: LoginComponent,
   },
   {
     path: '**',
-    redirectTo: 'landing',
+    component: LandingComponent,
   },
 ];
