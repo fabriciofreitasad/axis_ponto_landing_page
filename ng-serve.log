@@ -1,0 +1,76 @@
+
+> axis-ponto-landing@0.0.0 start
+> ng serve --host 127.0.0.1 --port 4200
+
+[33m>[39m Building...
+[32m√[39m Building...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m            [2m | [22m[1mRaw size[22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m           [2m | [22m [36m9.08 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m             [2m | [22m [36m2.46 kB[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m    [2m | [22m[1m11.54 kB[22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m            [2m | [22m[1mRaw size[22m
+[32mchunk-DQB3II6Y.js[39m  [2m | [22m[2mlanding[22m          [2m | [22m[36m57.19 kB[39m[2m | [22m
+[32mchunk-2GLCT72Y.js[39m  [2m | [22m[2mlogin-placeholder[22m[2m | [22m [36m4.71 kB[39m[2m | [22m
+
+Application bundle generation complete. [2.090 seconds] - 2026-04-25T16:45:24.573Z
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m4200[22m/[39m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m  [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m   [2m | [22m [36m2.46 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m  [2m | [22m[1mRaw size[22m
+[32mchunk-Y7SJC7NJ.js[39m  [2m | [22m[2mlanding[22m[2m | [22m[36m56.61 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.376 seconds] - 2026-04-25T16:46:15.189Z
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m  [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m   [2m | [22m [36m2.46 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m  [2m | [22m[1mRaw size[22m
+[32mchunk-DX7L7U42.js[39m  [2m | [22m[2mlanding[22m[2m | [22m[36m56.61 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.269 seconds] - 2026-04-25T17:02:42.361Z
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m            [2m | [22m[1mRaw size[22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m           [2m | [22m [36m9.08 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m             [2m | [22m [36m2.46 kB[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m    [2m | [22m[1m11.54 kB[22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m            [2m | [22m[1mRaw size[22m
+[32mchunk-DX7L7U42.js[39m  [2m | [22m[2mlanding[22m          [2m | [22m[36m56.61 kB[39m[2m | [22m
+[32mchunk-2GLCT72Y.js[39m  [2m | [22m[2mlogin-placeholder[22m[2m | [22m [36m4.71 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.258 seconds] - 2026-04-25T17:02:44.139Z
+
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m  [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m   [2m | [22m [36m2.46 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m  [2m | [22m[1mRaw size[22m
+[32mchunk-6TMGDZ2Q.js[39m  [2m | [22m[2mlanding[22m[2m | [22m[36m58.10 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.314 seconds] - 2026-04-25T17:07:34.051Z
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+
+No output file changes.
+
+Application bundle generation complete. [0.011 seconds] - 2026-04-25T17:46:31.178Z
+
+Page reload sent to client(s).
