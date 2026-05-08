@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
-import { RouterLink } from '@angular/router';
+
 
 interface FeatureItem {
   icon: string;
@@ -18,7 +18,7 @@ interface PlanItem {
 
 @Component({
   selector: 'app-landing',
-  imports: [MatButtonModule, MatIconModule, RouterLink],
+  imports: [MatButtonModule, MatIconModule],
   templateUrl: './landing.html',
   styleUrl: './landing.scss',
 })
